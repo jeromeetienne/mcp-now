@@ -1,6 +1,6 @@
 # mcp-now
 
-An MCP server that provides tools to get the current date and time.
+An MCP server that provides tools to get the current date and time. Mainly designed to easily test MCP compatibility.
 
 ## Tools
 
