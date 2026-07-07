@@ -33,12 +33,11 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/jeromeetienne/skillmd_collection.git",
-		"directory": "packages/mcp-now"
+		"url": "git+https://github.com/jeromeetienne/mcp-now.git"
 	},
-	"homepage": "https://github.com/jeromeetienne/skillmd_collection/tree/main/packages/mcp-now#readme",
+	"homepage": "https://github.com/jeromeetienne/mcp-now#readme",
 	"bugs": {
-		"url": "https://github.com/jeromeetienne/skillmd_collection/issues"
+		"url": "https://github.com/jeromeetienne/mcp-now/issues"
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "^1.29.0",
