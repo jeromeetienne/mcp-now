@@ -1,6 +1,6 @@
 {
 	"name": "mcp-now",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"description": "MCP server providing current date and time tools",
 	"type": "commonjs",
 	"main": "dist/index.js",
